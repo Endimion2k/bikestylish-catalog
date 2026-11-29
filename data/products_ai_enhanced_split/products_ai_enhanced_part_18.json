@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28T03:07:01.482093+00:00",
+  "last_updated": "2026-11-29T03:07:41.964622+00:00",
   "total_products": 250,
   "source": "sportxteam_feed",
   "part_info": {
@@ -9,38 +9,6 @@
     "original_total": 4728
   },
   "products": [
-    {
-      "id": "371725",
-      "sku": "371725",
-      "name": "Saboti Frana SXT 3 Culori 70 mm Negru/Grey/Rosu",
-      "brand": "SXT",
-      "category": "Saboti Frana",
-      "category_path": "Componente > Sisteme Franare > Saboti Frana",
-      "secondary_categories": [
-        "PROMOTII > TRANSPORT GRATUIT"
-      ],
-      "price": 20.0,
-      "price_net": 16.53,
-      "currency": "RON",
-      "availability": "in_stock",
-      "stock_quantity": 677,
-      "weight_kg": 0.08,
-      "url": "https://www.bikestylish.ro/saboti-frana-sxt-3-culori-70-mm-negru-grey-rosu.html",
-      "image": "https://s2.cdnmpro.com/861667841/p/raw/9/saboti-frana-sxt-3-culori-70-mm-negru-grey-rosu~11326359.webp",
-      "images": [
-        "https://s2.cdnmpro.com/861667841/p/raw/9/saboti-frana-sxt-3-culori-70-mm-negru-grey-rosu~11326359.webp",
-        "https://s2.cdnmpro.com/861667841/p/raw/2/saboti-frana-sxt-3-culori-70-mm-negru-grey-rosu~11326362.webp",
-        "https://s2.cdnmpro.com/861667841/p/raw/5/saboti-frana-sxt-3-culori-70-mm-negru-grey-rosu~11326365.webp"
-      ],
-      "tags": [
-        "Componente",
-        "SXT",
-        "Saboti Frana"
-      ],
-      "specs": {
-        "color": "Negru"
-      }
-    },
     {
       "id": "410852",
       "sku": "410852",
@@ -7579,6 +7547,36 @@
         "Bagaje Spate",
         "M-WAVE"
       ]
+    },
+    {
+      "id": "306106",
+      "sku": "306106",
+      "ean": "4715575901817",
+      "name": "Lant KMC e12 EPT 12 viteze 130 zale",
+      "brand": "KMC",
+      "category": "Lanturi",
+      "category_path": "Componente > Transmisie > Lanturi > Lanturi",
+      "price": 280.0,
+      "price_net": 231.4,
+      "currency": "RON",
+      "availability": "limited",
+      "stock_quantity": 5,
+      "weight_kg": 0.33,
+      "url": "https://www.bikestylish.ro/lant-kmc-e12-ept-12-viteze-130-zale.html",
+      "image": "https://s2.cdnmpro.com/861667841/p/raw/9/lant-kmc-e12-ept-12-viteze-130-zale~14681709.webp",
+      "images": [
+        "https://s2.cdnmpro.com/861667841/p/raw/9/lant-kmc-e12-ept-12-viteze-130-zale~14681709.webp"
+      ],
+      "category_description": "Bicycle chains - by speed count (6-12 speed)",
+      "tags": [
+        "12 viteze",
+        "Componente",
+        "KMC",
+        "Lanturi"
+      ],
+      "specs": {
+        "speeds": 12
+      }
     }
   ],
   "categories": [
@@ -7706,7 +7704,7 @@
       "name": "Anvelope Rigide",
       "full_path": "Componente > Anvelope - Camere > Anvelope Rigide",
       "product_count": 180,
-      "in_stock_count": 112
+      "in_stock_count": 111
     },
     {
       "id": "anvelope-tubulare",
@@ -7804,7 +7802,7 @@
       "name": "Biciclete Single - SPEED - Fixie",
       "full_path": "Biciclete > Biciclete Single - SPEED - Fixie",
       "product_count": 18,
-      "in_stock_count": 1
+      "in_stock_count": 18
     },
     {
       "id": "bidoane-suporti",

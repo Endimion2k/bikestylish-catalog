@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28T03:07:01.482093+00:00",
+  "last_updated": "2026-11-29T03:07:41.964622+00:00",
   "total_products": 250,
   "source": "sportxteam_feed",
   "part_info": {
@@ -9,36 +9,6 @@
     "original_total": 4728
   },
   "products": [
-    {
-      "id": "252998",
-      "sku": "252998",
-      "ean": "0726872065960",
-      "name": "Tija Sa SXT - 350 mm- 30.9 mm Negru Anodizat",
-      "brand": "SXT",
-      "category": "Tije Sa",
-      "category_path": "Componente > Sei - Tije - Coliere > Tije Sa",
-      "price": 78.0,
-      "price_net": 64.46,
-      "currency": "RON",
-      "availability": "in_stock",
-      "stock_quantity": 61,
-      "weight_kg": 1.0,
-      "url": "https://www.bikestylish.ro/tija-sa-sxt-350-mm-30-9-mm-negru-anodizat.html",
-      "image": "https://s2.cdnmpro.com/861667841/p/raw/4/tija-sa-sxt-350-mm-30-9-mm-negru-anodizat~12277974.webp",
-      "images": [
-        "https://s2.cdnmpro.com/861667841/p/raw/4/tija-sa-sxt-350-mm-30-9-mm-negru-anodizat~12277974.webp",
-        "https://s2.cdnmpro.com/861667841/p/raw/7/tija-sa-sxt-350-mm-30-9-mm-negru-anodizat~12277977.webp",
-        "https://s2.cdnmpro.com/861667841/p/raw/7/tija-sa-sxt-350-mm-30-9-mm-negru-anodizat~8340787.webp"
-      ],
-      "tags": [
-        "Componente",
-        "SXT",
-        "Tije Sa"
-      ],
-      "specs": {
-        "color": "Negru"
-      }
-    },
     {
       "id": "325163",
       "sku": "325163",
@@ -7630,6 +7600,35 @@
       "specs": {
         "color": "Negru"
       }
+    },
+    {
+      "id": "250999",
+      "sku": "250999",
+      "ean": "0664533242292",
+      "name": "Colier Tija Sa SXT 34.9mm XT-C76 Negru QR",
+      "brand": "SXT",
+      "category": "Coliere Tija Sa",
+      "category_path": "Componente > Sei - Tije - Coliere > Coliere Tija Sa",
+      "price": 22.0,
+      "price_net": 18.18,
+      "currency": "RON",
+      "availability": "in_stock",
+      "stock_quantity": 29,
+      "weight_kg": 0.05,
+      "url": "https://www.bikestylish.ro/colier-tija-sa-sxt-34-9mm-xt-c76-negru-qr.html",
+      "image": "https://s2.cdnmpro.com/861667841/p/raw/3/colier-tija-sa-sxt-34-9mm-xt-c76-negru-qr~8342743.webp",
+      "images": [
+        "https://s2.cdnmpro.com/861667841/p/raw/3/colier-tija-sa-sxt-34-9mm-xt-c76-negru-qr~8342743.webp",
+        "https://s2.cdnmpro.com/861667841/p/raw/6/colier-tija-sa-sxt-34-9mm-xt-c76-negru-qr~8342746.webp"
+      ],
+      "tags": [
+        "Coliere Tija Sa",
+        "Componente",
+        "SXT"
+      ],
+      "specs": {
+        "color": "Negru"
+      }
     }
   ],
   "categories": [
@@ -7757,7 +7756,7 @@
       "name": "Anvelope Rigide",
       "full_path": "Componente > Anvelope - Camere > Anvelope Rigide",
       "product_count": 180,
-      "in_stock_count": 112
+      "in_stock_count": 111
     },
     {
       "id": "anvelope-tubulare",
@@ -7855,7 +7854,7 @@
       "name": "Biciclete Single - SPEED - Fixie",
       "full_path": "Biciclete > Biciclete Single - SPEED - Fixie",
       "product_count": 18,
-      "in_stock_count": 1
+      "in_stock_count": 18
     },
     {
       "id": "bidoane-suporti",
