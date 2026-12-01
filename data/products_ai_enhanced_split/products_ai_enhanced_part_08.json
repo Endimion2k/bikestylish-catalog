@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T03:09:08.408582+00:00",
+  "last_updated": "2026-12-01T03:10:32.530819+00:00",
   "total_products": 250,
   "source": "sportxteam_feed",
   "part_info": {
@@ -996,8 +996,8 @@
       "price": 73.0,
       "price_net": 60.33,
       "currency": "RON",
-      "availability": "in_stock",
-      "stock_quantity": 15,
+      "availability": "out_of_stock",
+      "stock_quantity": 0,
       "weight_kg": 0.9,
       "url": "https://www.bikestylish.ro/angrenaj-metal-sxt-1v-negru-38t.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/1/angrenaj-metal-sxt-1v-negru-38t~8292601.webp",
@@ -7276,7 +7276,7 @@
       "name": "Angrenaje",
       "full_path": "Componente > Transmisie > Pedaliere > Angrenaje",
       "product_count": 67,
-      "in_stock_count": 43
+      "in_stock_count": 42
     },
     {
       "id": "angrenaje-e-bike",
