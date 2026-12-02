@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-01T03:10:32.530819+00:00",
-  "total_products": 228,
+  "last_updated": "2026-12-02T03:09:44.342234+00:00",
+  "total_products": 230,
   "source": "sportxteam_feed",
   "part_info": {
     "part_number": 19,
     "total_parts": 19,
-    "product_range": "4501-4728",
-    "original_total": 4728
+    "product_range": "4501-4730",
+    "original_total": 4730
   },
   "products": [
     {
@@ -1059,7 +1059,7 @@
       "price_net": 18.18,
       "currency": "RON",
       "availability": "in_stock",
-      "stock_quantity": 109,
+      "stock_quantity": 107,
       "url": "https://www.bikestylish.ro/camera-standard-vittoria-26x1-50-2-0-av-schrader-48mm.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/4/camera-standard-vittoria-26x1-50-2-0-av-schrader-48mm~15267414.webp",
       "images": [
@@ -1912,7 +1912,7 @@
       "price_net": 41.32,
       "currency": "RON",
       "availability": "in_stock",
-      "stock_quantity": 86,
+      "stock_quantity": 84,
       "weight_kg": 0.48,
       "url": "https://www.bikestylish.ro/pinion-filetat-ventura-7-viteze-13-28-t.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/4/pinion-filetat-ventura-7-viteze-13-28-t~15370404.webp",
@@ -6644,6 +6644,52 @@
         "color": "Negru",
         "speeds": 11
       }
+    },
+    {
+      "id": "05004170001",
+      "sku": "05004170001",
+      "ean": "4013288207623",
+      "name": "Trusa Mini WERA - 14 piese",
+      "brand": "Wera",
+      "category": "Truse - Mini Truse",
+      "category_path": "Service > Unelte Service > Truse - Mini Truse",
+      "price": 0.0,
+      "price_net": 0.0,
+      "currency": "RON",
+      "availability": "out_of_stock",
+      "stock_quantity": 0,
+      "url": "https://www.bikestylish.ro/trusa-mini-wera-14-piese.html",
+      "image": "https://s2.cdnmpro.com/861667841/p/raw/2/trusa-mini-wera-14-piese~15962022.webp",
+      "images": [
+        "https://s2.cdnmpro.com/861667841/p/raw/2/trusa-mini-wera-14-piese~15962022.webp",
+        "https://s2.cdnmpro.com/861667841/p/raw/5/trusa-mini-wera-14-piese~15962025.webp"
+      ],
+      "tags": [
+        "Service",
+        "Truse - Mini Truse",
+        "Wera"
+      ]
+    },
+    {
+      "id": "82079030",
+      "sku": "82079030",
+      "ean": "4013288211439",
+      "name": "Trusa Mini WERA - 13 piese",
+      "brand": "Wera",
+      "price": 0.0,
+      "price_net": 0.0,
+      "currency": "RON",
+      "availability": "out_of_stock",
+      "stock_quantity": 0,
+      "url": "https://www.bikestylish.ro/trusa-mini-wera-13-piese.html",
+      "image": "https://s2.cdnmpro.com/861667841/p/raw/6/trusa-mini-wera-13-piese~15963006.webp",
+      "images": [
+        "https://s2.cdnmpro.com/861667841/p/raw/6/trusa-mini-wera-13-piese~15963006.webp",
+        "https://s2.cdnmpro.com/861667841/p/raw/9/trusa-mini-wera-13-piese~15963009.webp"
+      ],
+      "tags": [
+        "Wera"
+      ]
     }
   ],
   "categories": [
@@ -7680,7 +7726,7 @@
       "id": "truse-mini-truse",
       "name": "Truse - Mini Truse",
       "full_path": "Service > Unelte Service > Truse - Mini Truse",
-      "product_count": 14,
+      "product_count": 15,
       "in_stock_count": 13
     },
     {
@@ -7737,7 +7783,7 @@
       "name": "Urban",
       "full_path": "Echipamente > Casti > Urban",
       "product_count": 3,
-      "in_stock_count": 3
+      "in_stock_count": 2
     },
     {
       "id": "urechi-cadre",
@@ -7789,6 +7835,7 @@
     "VELO",
     "VENTURA",
     "VITTORIA",
+    "Wera",
     "ZOOM",
     "cnSPOKE"
   ]
