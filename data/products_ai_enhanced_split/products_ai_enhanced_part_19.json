@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T03:09:44.342234+00:00",
+  "last_updated": "2026-12-03T03:09:56.329790+00:00",
   "total_products": 230,
   "source": "sportxteam_feed",
   "part_info": {
@@ -3019,7 +3019,7 @@
       "price_net": 66.12,
       "currency": "RON",
       "availability": "in_stock",
-      "stock_quantity": 8,
+      "stock_quantity": 7,
       "weight_kg": 0.58,
       "url": "https://www.bikestylish.ro/janta-sxt-er10-28-622-x-19c-36h-negru-capsata.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/2/janta-sxt-er10-28-622-x-19c-36h-negru-capsata~15462402.webp",
@@ -5757,7 +5757,7 @@
       "price_net": 123.97,
       "currency": "RON",
       "availability": "in_stock",
-      "stock_quantity": 45,
+      "stock_quantity": 43,
       "url": "https://www.bikestylish.ro/ochelari-100-strata-2-goggle-neon-yellow.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/0/ochelari-100-strata-2-goggle-neon-yellow~15890760.webp",
       "images": [
@@ -6676,6 +6676,8 @@
       "ean": "4013288211439",
       "name": "Trusa Mini WERA - 13 piese",
       "brand": "Wera",
+      "category": "Truse - Mini Truse",
+      "category_path": "Service > Unelte Service > Truse - Mini Truse",
       "price": 0.0,
       "price_net": 0.0,
       "currency": "RON",
@@ -6688,6 +6690,8 @@
         "https://s2.cdnmpro.com/861667841/p/raw/9/trusa-mini-wera-13-piese~15963009.webp"
       ],
       "tags": [
+        "Service",
+        "Truse - Mini Truse",
         "Wera"
       ]
     }
@@ -6845,7 +6849,7 @@
       "name": "Axe - Accesorii Butuci",
       "full_path": "Roti > Butuci - Accesorii > Axe - Accesorii Butuci",
       "product_count": 59,
-      "in_stock_count": 38
+      "in_stock_count": 37
     },
     {
       "id": "b-b-pedalier",
@@ -7293,7 +7297,7 @@
       "name": "Lumini Fata",
       "full_path": "Accesorii > Lumini > Lumini Fata",
       "product_count": 31,
-      "in_stock_count": 23
+      "in_stock_count": 22
     },
     {
       "id": "lumini-spate",
@@ -7363,7 +7367,7 @@
       "name": "Nipluri - Accesorii",
       "full_path": "Roti > Spite si Nipluri > Nipluri - Accesorii",
       "product_count": 12,
-      "in_stock_count": 9
+      "in_stock_count": 8
     },
     {
       "id": "ochelari-ciclism",
@@ -7412,7 +7416,7 @@
       "name": "Pedale Platforma",
       "full_path": "Componente > Pedale > Pedale Platforma",
       "product_count": 146,
-      "in_stock_count": 99
+      "in_stock_count": 105
     },
     {
       "id": "pinioane",
@@ -7726,7 +7730,7 @@
       "id": "truse-mini-truse",
       "name": "Truse - Mini Truse",
       "full_path": "Service > Unelte Service > Truse - Mini Truse",
-      "product_count": 15,
+      "product_count": 16,
       "in_stock_count": 13
     },
     {
