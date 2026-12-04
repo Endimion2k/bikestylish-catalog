@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-03T03:09:56.329790+00:00",
-  "total_products": 230,
+  "last_updated": "2026-12-04T03:08:05.562159+00:00",
+  "total_products": 232,
   "source": "sportxteam_feed",
   "part_info": {
     "part_number": 19,
     "total_parts": 19,
-    "product_range": "4501-4730",
-    "original_total": 4730
+    "product_range": "4501-4732",
+    "original_total": 4732
   },
   "products": [
     {
@@ -106,7 +106,7 @@
       "price_net": 30.58,
       "currency": "RON",
       "availability": "in_stock",
-      "stock_quantity": 48,
+      "stock_quantity": 47,
       "weight_kg": 0.46,
       "url": "https://www.bikestylish.ro/antifurt-cu-cheie-m-wave-s-10-18-albastru.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/1/antifurt-cu-cheie-m-wave-s-10-18-albastru~14681721.webp",
@@ -2061,7 +2061,7 @@
       "price_net": 28.93,
       "currency": "RON",
       "availability": "in_stock",
-      "stock_quantity": 9,
+      "stock_quantity": 8,
       "weight_kg": 0.07,
       "url": "https://www.bikestylish.ro/cheie-spite-super-b-tb-5502.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/6/cheie-spite-super-b-tb-5502~15370506.webp",
@@ -3018,8 +3018,8 @@
       "price": 80.0,
       "price_net": 66.12,
       "currency": "RON",
-      "availability": "in_stock",
-      "stock_quantity": 7,
+      "availability": "limited",
+      "stock_quantity": 4,
       "weight_kg": 0.58,
       "url": "https://www.bikestylish.ro/janta-sxt-er10-28-622-x-19c-36h-negru-capsata.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/2/janta-sxt-er10-28-622-x-19c-36h-negru-capsata~15462402.webp",
@@ -4597,7 +4597,7 @@
       "price_net": 23.14,
       "currency": "RON",
       "availability": "in_stock",
-      "stock_quantity": 500,
+      "stock_quantity": 498,
       "url": "https://www.bikestylish.ro/placute-frana-sxt-atz851-shimano-organice.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/9/placute-frana-sxt-atz851-shimano-organice~15715479.webp",
       "images": [
@@ -6694,6 +6694,62 @@
         "Truse - Mini Truse",
         "Wera"
       ]
+    },
+    {
+      "id": "HTAX01AN",
+      "sku": "HTAX01AN",
+      "ean": "4711126200514",
+      "name": "Pedale HT AX01A Negru",
+      "brand": "HT COMPONENTS",
+      "category": "Pedale Platforma",
+      "category_path": "Componente > Pedale > Pedale Platforma",
+      "price": 250.0,
+      "price_net": 206.61,
+      "currency": "RON",
+      "availability": "limited",
+      "stock_quantity": 1,
+      "url": "https://www.bikestylish.ro/pedale-ht-ax01a-negru.html",
+      "image": "https://s2.cdnmpro.com/861667841/p/raw/5/pedale-ht-ax01a-negru~15972015.webp",
+      "images": [
+        "https://s2.cdnmpro.com/861667841/p/raw/5/pedale-ht-ax01a-negru~15972015.webp",
+        "https://s2.cdnmpro.com/861667841/p/raw/8/pedale-ht-ax01a-negru~15972018.webp",
+        "https://s2.cdnmpro.com/861667841/p/raw/1/pedale-ht-ax01a-negru~15972021.webp"
+      ],
+      "tags": [
+        "Componente",
+        "HT COMPONENTS",
+        "Pedale Platforma"
+      ],
+      "specs": {
+        "color": "Negru"
+      }
+    },
+    {
+      "id": "HTANS10N",
+      "sku": "HTANS10N",
+      "name": "Pedale HT ANS10 Negru",
+      "brand": "HT COMPONENTS",
+      "category": "Pedale Platforma",
+      "category_path": "Componente > Pedale > Pedale Platforma",
+      "price": 425.0,
+      "price_net": 351.24,
+      "currency": "RON",
+      "availability": "limited",
+      "stock_quantity": 1,
+      "url": "https://www.bikestylish.ro/pedale-ht-ans10-negru.html",
+      "image": "https://s2.cdnmpro.com/861667841/p/raw/4/pedale-ht-ans10-negru~15972024.webp",
+      "images": [
+        "https://s2.cdnmpro.com/861667841/p/raw/4/pedale-ht-ans10-negru~15972024.webp",
+        "https://s2.cdnmpro.com/861667841/p/raw/7/pedale-ht-ans10-negru~15972027.webp"
+      ],
+      "tags": [
+        "Componente",
+        "HT COMPONENTS",
+        "Pedale Platforma"
+      ],
+      "specs": {
+        "color": "Negru"
+      }
     }
   ],
   "categories": [
@@ -6751,7 +6807,7 @@
       "name": "Angrenaje",
       "full_path": "Componente > Transmisie > Pedaliere > Angrenaje",
       "product_count": 67,
-      "in_stock_count": 42
+      "in_stock_count": 43
     },
     {
       "id": "angrenaje-e-bike",
@@ -6842,7 +6898,7 @@
       "name": "Aparatori Spate",
       "full_path": "Accesorii > Aparatori Noroi > Aparatori Spate",
       "product_count": 11,
-      "in_stock_count": 10
+      "in_stock_count": 9
     },
     {
       "id": "axe-accesorii-butuci",
@@ -7164,7 +7220,7 @@
       "name": "Flori Furca - Distantiere - Accesorii",
       "full_path": "Componente > Suspensii - Cuvete > Flori Furca - Distantiere - Accesorii",
       "product_count": 23,
-      "in_stock_count": 22
+      "in_stock_count": 21
     },
     {
       "id": "foi-angrenaje",
@@ -7304,7 +7360,7 @@
       "name": "Lumini Spate",
       "full_path": "Accesorii > Lumini > Lumini Spate",
       "product_count": 31,
-      "in_stock_count": 24
+      "in_stock_count": 23
     },
     {
       "id": "mtb-full-face",
@@ -7415,8 +7471,8 @@
       "id": "pedale-platforma",
       "name": "Pedale Platforma",
       "full_path": "Componente > Pedale > Pedale Platforma",
-      "product_count": 146,
-      "in_stock_count": 105
+      "product_count": 148,
+      "in_stock_count": 107
     },
     {
       "id": "pinioane",
@@ -7507,7 +7563,7 @@
       "name": "Reflectorizante",
       "full_path": "Accesorii > Lumini > Reflectorizante",
       "product_count": 21,
-      "in_stock_count": 19
+      "in_stock_count": 18
     },
     {
       "id": "roti-ajutatoare-articole-copii",

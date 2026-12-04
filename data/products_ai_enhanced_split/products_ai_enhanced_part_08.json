@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-03T03:09:56.329790+00:00",
+  "last_updated": "2026-12-04T03:08:05.562159+00:00",
   "total_products": 250,
   "source": "sportxteam_feed",
   "part_info": {
     "part_number": 8,
     "total_parts": 19,
     "product_range": "1751-2000",
-    "original_total": 4730
+    "original_total": 4732
   },
   "products": [
     {
@@ -362,7 +362,7 @@
       "price_net": 180.91,
       "currency": "RON",
       "availability": "limited",
-      "stock_quantity": 3,
+      "stock_quantity": 1,
       "weight_kg": 0.03,
       "url": "https://www.bikestylish.ro/ureche-cadru-pilo-d856-merida.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/2/ureche-cadru-pilo-d856-merida~8292532.webp",
@@ -996,12 +996,13 @@
       "price": 73.0,
       "price_net": 60.33,
       "currency": "RON",
-      "availability": "out_of_stock",
-      "stock_quantity": 0,
+      "availability": "limited",
+      "stock_quantity": 2,
       "weight_kg": 0.9,
       "url": "https://www.bikestylish.ro/angrenaj-metal-sxt-1v-negru-38t.html",
-      "image": "https://s2.cdnmpro.com/861667841/p/raw/1/angrenaj-metal-sxt-1v-negru-38t~8292601.webp",
+      "image": "https://s2.cdnmpro.com/861667841/p/raw/0/angrenaj-metal-sxt-1v-negru-38t~15971910.webp",
       "images": [
+        "https://s2.cdnmpro.com/861667841/p/raw/0/angrenaj-metal-sxt-1v-negru-38t~15971910.webp",
         "https://s2.cdnmpro.com/861667841/p/raw/1/angrenaj-metal-sxt-1v-negru-38t~8292601.webp"
       ],
       "category_description": "Cranksets - pedal arms and chainrings",
@@ -3280,7 +3281,7 @@
       "price_net": 30.58,
       "currency": "RON",
       "availability": "in_stock",
-      "stock_quantity": 963,
+      "stock_quantity": 962,
       "weight_kg": 0.19,
       "url": "https://www.bikestylish.ro/camera-kenda-14-x-2-50-av-valva-45.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/2/camera-kenda-14-x-2-50-av-valva-45~8324272.webp",
@@ -3367,7 +3368,7 @@
       "price_net": 47.93,
       "currency": "RON",
       "availability": "limited",
-      "stock_quantity": 4,
+      "stock_quantity": 3,
       "weight_kg": 0.44,
       "url": "https://www.bikestylish.ro/antifurt-cadru-m-wave-ring.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/4/antifurt-cadru-m-wave-ring~8324344.webp",
@@ -3393,7 +3394,7 @@
       "price_net": 50.0,
       "currency": "RON",
       "availability": "in_stock",
-      "stock_quantity": 39,
+      "stock_quantity": 38,
       "weight_kg": 0.32,
       "url": "https://www.bikestylish.ro/antifurt-cu-cifru-m-wave-ds-12-10-s-negru.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/0/antifurt-cu-cifru-m-wave-ds-12-10-s-negru~8324350.webp",
@@ -7277,7 +7278,7 @@
       "name": "Angrenaje",
       "full_path": "Componente > Transmisie > Pedaliere > Angrenaje",
       "product_count": 67,
-      "in_stock_count": 42
+      "in_stock_count": 43
     },
     {
       "id": "angrenaje-e-bike",
@@ -7368,7 +7369,7 @@
       "name": "Aparatori Spate",
       "full_path": "Accesorii > Aparatori Noroi > Aparatori Spate",
       "product_count": 11,
-      "in_stock_count": 10
+      "in_stock_count": 9
     },
     {
       "id": "axe-accesorii-butuci",
@@ -7690,7 +7691,7 @@
       "name": "Flori Furca - Distantiere - Accesorii",
       "full_path": "Componente > Suspensii - Cuvete > Flori Furca - Distantiere - Accesorii",
       "product_count": 23,
-      "in_stock_count": 22
+      "in_stock_count": 21
     },
     {
       "id": "foi-angrenaje",
@@ -7830,7 +7831,7 @@
       "name": "Lumini Spate",
       "full_path": "Accesorii > Lumini > Lumini Spate",
       "product_count": 31,
-      "in_stock_count": 24
+      "in_stock_count": 23
     },
     {
       "id": "mtb-full-face",
@@ -7941,8 +7942,8 @@
       "id": "pedale-platforma",
       "name": "Pedale Platforma",
       "full_path": "Componente > Pedale > Pedale Platforma",
-      "product_count": 146,
-      "in_stock_count": 105
+      "product_count": 148,
+      "in_stock_count": 107
     },
     {
       "id": "pinioane",
@@ -8033,7 +8034,7 @@
       "name": "Reflectorizante",
       "full_path": "Accesorii > Lumini > Reflectorizante",
       "product_count": 21,
-      "in_stock_count": 19
+      "in_stock_count": 18
     },
     {
       "id": "roti-ajutatoare-articole-copii",
