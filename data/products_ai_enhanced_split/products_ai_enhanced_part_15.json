@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-04T03:08:05.562159+00:00",
+  "last_updated": "2026-12-05T03:06:42.995570+00:00",
   "total_products": 250,
   "source": "sportxteam_feed",
   "part_info": {
     "part_number": 15,
     "total_parts": 19,
     "product_range": "3501-3750",
-    "original_total": 4732
+    "original_total": 4731
   },
   "products": [
     {
@@ -840,34 +840,6 @@
         "bike_type": [
           "E-Bike"
         ]
-      }
-    },
-    {
-      "id": "MFEX9",
-      "sku": "MFEX9",
-      "ean": "4710944237627",
-      "name": "Pinion Filetat SUNRACE 9V 11-32T",
-      "brand": "SHIMANO",
-      "category": "Pinioane Filetate",
-      "category_path": "Componente > Transmisie > Pinioane > Pinioane Filetate",
-      "price": 247.5,
-      "price_net": 204.55,
-      "currency": "RON",
-      "availability": "limited",
-      "stock_quantity": 1,
-      "url": "https://www.bikestylish.ro/pinion-filetat-sunrace-9v-11-32t.html",
-      "image": "https://s2.cdnmpro.com/861667841/p/raw/5/pinion-filetat-sunrace-9v-11-32t~8338525.webp",
-      "images": [
-        "https://s2.cdnmpro.com/861667841/p/raw/5/pinion-filetat-sunrace-9v-11-32t~8338525.webp"
-      ],
-      "tags": [
-        "9 viteze",
-        "Componente",
-        "Pinioane Filetate",
-        "SHIMANO"
-      ],
-      "specs": {
-        "speeds": 9
       }
     },
     {
@@ -7650,6 +7622,32 @@
       "specs": {
         "color": "Negru"
       }
+    },
+    {
+      "id": "325163",
+      "sku": "325163",
+      "ean": "2802300000005",
+      "name": "Butuc Fata Fat Bike SXT 36H FD 3/8-135-145 mm Ax",
+      "brand": "SXT",
+      "category": "Butuci Frana Disc",
+      "category_path": "Roti > Butuci - Accesorii > Butuci Frana Disc",
+      "price": 99.0,
+      "price_net": 81.82,
+      "currency": "RON",
+      "availability": "in_stock",
+      "stock_quantity": 24,
+      "weight_kg": 0.8,
+      "url": "https://www.bikestylish.ro/butuc-fata-fat-bike-sxt-36h-fd-3-8-135-145-mm-ax.html",
+      "image": "https://s2.cdnmpro.com/861667841/p/raw/4/butuc-fata-fat-bike-sxt-36h-fd-3-8-135-145-mm-ax~15836184.webp",
+      "images": [
+        "https://s2.cdnmpro.com/861667841/p/raw/4/butuc-fata-fat-bike-sxt-36h-fd-3-8-135-145-mm-ax~15836184.webp",
+        "https://s2.cdnmpro.com/861667841/p/raw/7/butuc-fata-fat-bike-sxt-36h-fd-3-8-135-145-mm-ax~15836187.webp"
+      ],
+      "tags": [
+        "Butuci Frana Disc",
+        "Roti",
+        "SXT"
+      ]
     }
   ],
   "categories": [
@@ -8392,8 +8390,8 @@
       "id": "pinioane-filetate",
       "name": "Pinioane Filetate",
       "full_path": "Componente > Transmisie > Pinioane > Pinioane Filetate",
-      "product_count": 42,
-      "in_stock_count": 29
+      "product_count": 41,
+      "in_stock_count": 28
     },
     {
       "id": "pipe-ghidon",
