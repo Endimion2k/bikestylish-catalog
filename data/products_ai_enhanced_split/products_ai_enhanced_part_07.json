@@ -1,128 +1,14 @@
 {
-  "last_updated": "2026-12-06T03:07:41.286566+00:00",
+  "last_updated": "2026-12-07T03:08:50.522423+00:00",
   "total_products": 250,
   "source": "sportxteam_feed",
   "part_info": {
     "part_number": 7,
     "total_parts": 19,
     "product_range": "1501-1750",
-    "original_total": 4731
+    "original_total": 4724
   },
   "products": [
-    {
-      "id": "A07130760",
-      "sku": "A07130760",
-      "ean": "8590816036574",
-      "name": "Manusi Ciclism AUTHOR Team X6 XXL Negru",
-      "brand": "AUTHOR",
-      "category": "Manusi Ciclism",
-      "category_path": "Echipamente > Manusi Ciclism",
-      "price": 49.5,
-      "price_net": 40.91,
-      "currency": "RON",
-      "availability": "out_of_stock",
-      "stock_quantity": 0,
-      "url": "https://www.bikestylish.ro/manusi-ciclism-author-team-x6-xxl-negru.html",
-      "image": "https://s2.cdnmpro.com/861667841/p/raw/5/manusi-ciclism-author-team-x6-xxl-negru~8290495.webp",
-      "images": [
-        "https://s2.cdnmpro.com/861667841/p/raw/5/manusi-ciclism-author-team-x6-xxl-negru~8290495.webp",
-        "https://s2.cdnmpro.com/861667841/p/raw/5/manusi-ciclism-author-team-x6-xxl-negru~8291125.webp"
-      ],
-      "tags": [
-        "AUTHOR",
-        "Echipamente",
-        "Manusi Ciclism"
-      ],
-      "specs": {
-        "color": "Negru"
-      }
-    },
-    {
-      "id": "431513",
-      "sku": "431513",
-      "ean": "2801386000008",
-      "name": "Cos Metal Fata 26-28 M-WAVE 1 Silver",
-      "brand": "M-WAVE",
-      "category": "Cosuri  Fata",
-      "category_path": "Accesorii > TRANSPORT > Cosuri Transport > Cosuri  Fata",
-      "price": 55.0,
-      "price_net": 45.45,
-      "currency": "RON",
-      "availability": "in_stock",
-      "stock_quantity": 7,
-      "weight_kg": 0.85,
-      "url": "https://www.bikestylish.ro/cos-metal-fata-26-28-m-wave-1-silver.html",
-      "image": "https://s2.cdnmpro.com/861667841/p/raw/1/cos-metal-fata-26-28-m-wave-1-silver~8290501.webp",
-      "images": [
-        "https://s2.cdnmpro.com/861667841/p/raw/1/cos-metal-fata-26-28-m-wave-1-silver~8290501.webp"
-      ],
-      "tags": [
-        "Accesorii",
-        "Cosuri  Fata",
-        "M-WAVE"
-      ],
-      "specs": {
-        "color": "Silver"
-      }
-    },
-    {
-      "id": "613048",
-      "sku": "613048",
-      "ean": "4058331000028",
-      "name": "Kit Service BROSE S MAG Motor (MAGNESIUM)",
-      "brand": "BROSE",
-      "category": "Motoare E-Bike",
-      "category_path": "E-Mobility > Motoare E-Bike",
-      "price": 690.0,
-      "price_net": 570.25,
-      "currency": "RON",
-      "availability": "limited",
-      "stock_quantity": 4,
-      "weight_kg": 0.15,
-      "url": "https://www.bikestylish.ro/kit-service-brose-s-mag-motor-magnesium.html",
-      "image": "https://s2.cdnmpro.com/861667841/p/raw/7/kit-service-brose-s-mag-motor-magnesium~8290507.webp",
-      "images": [
-        "https://s2.cdnmpro.com/861667841/p/raw/7/kit-service-brose-s-mag-motor-magnesium~8290507.webp"
-      ],
-      "tags": [
-        "BROSE",
-        "E-Bike",
-        "E-Mobility",
-        "Motoare E-Bike"
-      ],
-      "specs": {
-        "bike_type": [
-          "E-Bike"
-        ]
-      }
-    },
-    {
-      "id": "P20057",
-      "sku": "P20057",
-      "ean": "6973146600561",
-      "name": "Manusi Ciclism P2R GRIPPEX Negru-Negru XXL",
-      "brand": "SXT",
-      "category": "Manusi Ciclism",
-      "category_path": "Echipamente > Manusi Ciclism",
-      "price": 38.0,
-      "price_net": 31.4,
-      "currency": "RON",
-      "availability": "in_stock",
-      "stock_quantity": 8,
-      "url": "https://www.bikestylish.ro/manusi-ciclism-p2r-grippex-negru-negru-xxl.html",
-      "image": "https://s2.cdnmpro.com/861667841/p/raw/6/manusi-ciclism-p2r-grippex-negru-negru-xxl~8290516.webp",
-      "images": [
-        "https://s2.cdnmpro.com/861667841/p/raw/6/manusi-ciclism-p2r-grippex-negru-negru-xxl~8290516.webp"
-      ],
-      "tags": [
-        "Echipamente",
-        "Manusi Ciclism",
-        "SXT"
-      ],
-      "specs": {
-        "color": "Negru"
-      }
-    },
     {
       "id": "P20055",
       "sku": "P20055",
@@ -1137,8 +1023,8 @@
       "brand": "ZOOM",
       "category": "Tije Sa",
       "category_path": "Componente > Sei - Tije - Coliere > Tije Sa",
-      "price": 108.9,
-      "price_net": 90.0,
+      "price": 110.0,
+      "price_net": 90.91,
       "currency": "RON",
       "availability": "in_stock",
       "stock_quantity": 21,
@@ -1163,8 +1049,8 @@
       "brand": "ZOOM",
       "category": "Tije Sa",
       "category_path": "Componente > Sei - Tije - Coliere > Tije Sa",
-      "price": 108.9,
-      "price_net": 90.0,
+      "price": 110.0,
+      "price_net": 90.91,
       "currency": "RON",
       "availability": "in_stock",
       "stock_quantity": 15,
@@ -2743,8 +2629,8 @@
       "brand": "ZOOM",
       "category": "Tije Sa",
       "category_path": "Componente > Sei - Tije - Coliere > Tije Sa",
-      "price": 108.9,
-      "price_net": 90.0,
+      "price": 110.0,
+      "price_net": 90.91,
       "currency": "RON",
       "availability": "in_stock",
       "stock_quantity": 15,
@@ -2940,37 +2826,6 @@
         "Echipamente",
         "M-WAVE"
       ]
-    },
-    {
-      "id": "730231",
-      "sku": "730231",
-      "ean": "887539029043",
-      "name": "Casca Copii M-WAVE SMILEKID-X XS - (46-52 cm)",
-      "brand": "M-WAVE",
-      "category": "Copii",
-      "category_path": "Echipamente > Casti > Copii",
-      "price": 85.8,
-      "price_net": 70.91,
-      "currency": "RON",
-      "availability": "out_of_stock",
-      "stock_quantity": 0,
-      "weight_kg": 0.5,
-      "url": "https://www.bikestylish.ro/casca-copii-m-wave-smilekid-x-xs-46-52-cm.html",
-      "image": "https://s2.cdnmpro.com/861667841/p/raw/4/casca-copii-m-wave-smilekid-x-xs-46-52-cm~8290864.webp",
-      "images": [
-        "https://s2.cdnmpro.com/861667841/p/raw/4/casca-copii-m-wave-smilekid-x-xs-46-52-cm~8290864.webp",
-        "https://s2.cdnmpro.com/861667841/p/raw/6/casca-copii-m-wave-smilekid-x-xs-46-52-cm~8291866.webp"
-      ],
-      "tags": [
-        "Copii",
-        "Echipamente",
-        "M-WAVE"
-      ],
-      "specs": {
-        "bike_type": [
-          "Copii"
-        ]
-      }
     },
     {
       "id": "122317",
@@ -7146,6 +7001,134 @@
         "PILO",
         "Urechi Cadru"
       ]
+    },
+    {
+      "id": "D281",
+      "sku": "D281",
+      "ean": "7290107112697",
+      "name": "Ureche Cadru PILO D281 Specialized",
+      "brand": "PILO",
+      "category": "Urechi Cadru",
+      "category_path": "Componente > Urechi - Cadre > Urechi Cadru",
+      "price": 137.5,
+      "price_net": 113.64,
+      "currency": "RON",
+      "availability": "limited",
+      "stock_quantity": 2,
+      "weight_kg": 0.03,
+      "url": "https://www.bikestylish.ro/ureche-cadru-pilo-d281-specialized.html",
+      "image": "https://s2.cdnmpro.com/861667841/p/raw/3/ureche-cadru-pilo-d281-specialized~8292493.webp",
+      "images": [
+        "https://s2.cdnmpro.com/861667841/p/raw/3/ureche-cadru-pilo-d281-specialized~8292493.webp"
+      ],
+      "tags": [
+        "Componente",
+        "PILO",
+        "Urechi Cadru"
+      ]
+    },
+    {
+      "id": "D294",
+      "sku": "D294",
+      "ean": "7290107112826",
+      "name": "Ureche Cadru PILO D294 Gary Fisher, Trek",
+      "brand": "PILO",
+      "category": "Urechi Cadru",
+      "category_path": "Componente > Urechi - Cadre > Urechi Cadru",
+      "price": 154.0,
+      "price_net": 127.27,
+      "currency": "RON",
+      "availability": "limited",
+      "stock_quantity": 3,
+      "weight_kg": 0.03,
+      "url": "https://www.bikestylish.ro/ureche-cadru-pilo-d294-gary-fisher-trek.html",
+      "image": "https://s2.cdnmpro.com/861667841/p/raw/6/ureche-cadru-pilo-d294-gary-fisher-trek~8292496.webp",
+      "images": [
+        "https://s2.cdnmpro.com/861667841/p/raw/6/ureche-cadru-pilo-d294-gary-fisher-trek~8292496.webp",
+        "https://s2.cdnmpro.com/861667841/p/raw/9/ureche-cadru-pilo-d294-gary-fisher-trek~8293099.webp"
+      ],
+      "tags": [
+        "Componente",
+        "PILO",
+        "Urechi Cadru"
+      ]
+    },
+    {
+      "id": "D397",
+      "sku": "D397",
+      "ean": "7290107113991",
+      "name": "Ureche Cadru PILO D397 GT",
+      "brand": "PILO",
+      "category": "Urechi Cadru",
+      "category_path": "Componente > Urechi - Cadre > Urechi Cadru",
+      "price": 143.0,
+      "price_net": 118.18,
+      "currency": "RON",
+      "availability": "out_of_stock",
+      "stock_quantity": 0,
+      "weight_kg": 0.03,
+      "url": "https://www.bikestylish.ro/ureche-cadru-pilo-d397-gt.html",
+      "image": "https://s2.cdnmpro.com/861667841/p/raw/9/ureche-cadru-pilo-d397-gt~8292499.webp",
+      "images": [
+        "https://s2.cdnmpro.com/861667841/p/raw/9/ureche-cadru-pilo-d397-gt~8292499.webp",
+        "https://s2.cdnmpro.com/861667841/p/raw/2/ureche-cadru-pilo-d397-gt~8293102.webp",
+        "https://s2.cdnmpro.com/861667841/p/raw/5/ureche-cadru-pilo-d397-gt~8293105.webp"
+      ],
+      "tags": [
+        "Componente",
+        "PILO",
+        "Urechi Cadru"
+      ]
+    },
+    {
+      "id": "D421",
+      "sku": "D421",
+      "ean": "7290107114295",
+      "name": "Ureche Cadru PILO D421 Kross",
+      "brand": "PILO",
+      "category": "Urechi Cadru",
+      "category_path": "Componente > Urechi - Cadre > Urechi Cadru",
+      "price": 192.5,
+      "price_net": 159.09,
+      "currency": "RON",
+      "availability": "limited",
+      "stock_quantity": 2,
+      "weight_kg": 0.03,
+      "url": "https://www.bikestylish.ro/ureche-cadru-pilo-d421-kross.html",
+      "image": "https://s2.cdnmpro.com/861667841/p/raw/2/ureche-cadru-pilo-d421-kross~8292502.webp",
+      "images": [
+        "https://s2.cdnmpro.com/861667841/p/raw/2/ureche-cadru-pilo-d421-kross~8292502.webp"
+      ],
+      "tags": [
+        "Componente",
+        "PILO",
+        "Urechi Cadru"
+      ]
+    },
+    {
+      "id": "D448",
+      "sku": "D448",
+      "ean": "7290107114578",
+      "name": "Ureche Cadru PILO D448 Scott, Ritchey",
+      "brand": "PILO",
+      "category": "Urechi Cadru",
+      "category_path": "Componente > Urechi - Cadre > Urechi Cadru",
+      "price": 165.0,
+      "price_net": 136.36,
+      "currency": "RON",
+      "availability": "out_of_stock",
+      "stock_quantity": 0,
+      "weight_kg": 0.03,
+      "url": "https://www.bikestylish.ro/ureche-cadru-pilo-d448-scott-ritchey.html",
+      "image": "https://s2.cdnmpro.com/861667841/p/raw/5/ureche-cadru-pilo-d448-scott-ritchey~8292505.webp",
+      "images": [
+        "https://s2.cdnmpro.com/861667841/p/raw/5/ureche-cadru-pilo-d448-scott-ritchey~8292505.webp"
+      ],
+      "tags": [
+        "Componente",
+        "PILO",
+        "Urechi Cadru"
+      ]
     }
   ],
   "categories": [
@@ -7154,7 +7137,7 @@
       "name": "Accesorii",
       "full_path": "Componente > Transmisie > Pedaliere > Accesorii",
       "product_count": 29,
-      "in_stock_count": 21
+      "in_stock_count": 22
     },
     {
       "id": "accesorii-e-bike",
@@ -7524,7 +7507,7 @@
       "id": "copii",
       "name": "Copii",
       "full_path": "Echipamente > Casti > Copii",
-      "product_count": 13,
+      "product_count": 7,
       "in_stock_count": 3
     },
     {
@@ -7560,7 +7543,7 @@
       "name": "Cricuri Mijloc",
       "full_path": "Accesorii > Cricuri Bicicleta > Cricuri Mijloc",
       "product_count": 14,
-      "in_stock_count": 12
+      "in_stock_count": 14
     },
     {
       "id": "cricuri-spate",
@@ -7762,7 +7745,7 @@
       "id": "mtb-full-face",
       "name": "MTB - Full Face",
       "full_path": "Echipamente > Casti > MTB - Full Face",
-      "product_count": 8,
+      "product_count": 7,
       "in_stock_count": 7
     },
     {
@@ -7777,7 +7760,7 @@
       "name": "Manete Frana",
       "full_path": "Componente > Sisteme Franare > Manete Frana",
       "product_count": 19,
-      "in_stock_count": 16
+      "in_stock_count": 17
     },
     {
       "id": "manete-schimbator",
@@ -8071,7 +8054,7 @@
       "name": "Sistem VELO - FIT",
       "full_path": "Componente > Sei - Tije - Coliere > Sistem VELO - FIT",
       "product_count": 22,
-      "in_stock_count": 18
+      "in_stock_count": 19
     },
     {
       "id": "sonerii",
