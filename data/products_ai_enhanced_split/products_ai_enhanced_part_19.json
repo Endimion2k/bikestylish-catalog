@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T03:08:50.522423+00:00",
+  "last_updated": "2026-12-08T03:07:06.598881+00:00",
   "total_products": 224,
   "source": "sportxteam_feed",
   "part_info": {
@@ -1817,6 +1817,7 @@
       "image": "https://s2.cdnmpro.com/861667841/p/raw/7/lant-kmc-x12-negru-12-viteze-126-zale-ceruit~15981807.webp",
       "images": [
         "https://s2.cdnmpro.com/861667841/p/raw/7/lant-kmc-x12-negru-12-viteze-126-zale-ceruit~15981807.webp",
+        "https://s2.cdnmpro.com/861667841/p/raw/2/lant-kmc-x12-negru-12-viteze-126-zale-ceruit~15982902.webp",
         "https://s2.cdnmpro.com/861667841/p/raw/3/lant-kmc-x12-negru-12-viteze-126-zale-ceruit~15370503.webp"
       ],
       "category_description": "Bicycle chains - by speed count (6-12 speed)",
@@ -2833,8 +2834,8 @@
       "price": 75.0,
       "price_net": 61.98,
       "currency": "RON",
-      "availability": "in_stock",
-      "stock_quantity": 10,
+      "availability": "out_of_stock",
+      "stock_quantity": 0,
       "url": "https://www.bikestylish.ro/janta-sxt-er10-24-507-x-19c-36h-negru-v-break-capsata.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/3/janta-sxt-er10-24-507-x-19c-36h-negru-v-break-capsata~15462483.webp",
       "images": [
@@ -5083,7 +5084,7 @@
       "price_net": 99.17,
       "currency": "RON",
       "availability": "limited",
-      "stock_quantity": 3,
+      "stock_quantity": 2,
       "url": "https://www.bikestylish.ro/butuc-fata-shimano-hg-mt410-15-x-110-mm-28-h-cl.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/5/butuc-fata-shimano-hg-mt410-15-x-110-mm-28-h-cl~15816795.webp",
       "images": [
@@ -5290,7 +5291,9 @@
       "url": "https://www.bikestylish.ro/lant-kmc-z1-wide-gold-112-zale.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/3/lant-kmc-z1-wide-gold-112-zale~15846243.webp",
       "images": [
-        "https://s2.cdnmpro.com/861667841/p/raw/3/lant-kmc-z1-wide-gold-112-zale~15846243.webp"
+        "https://s2.cdnmpro.com/861667841/p/raw/3/lant-kmc-z1-wide-gold-112-zale~15846243.webp",
+        "https://s2.cdnmpro.com/861667841/p/raw/2/lant-kmc-z1-wide-gold-112-zale~15983052.webp",
+        "https://s2.cdnmpro.com/861667841/p/raw/5/lant-kmc-z1-wide-gold-112-zale~15983055.webp"
       ],
       "category_description": "Bicycle chains - by speed count (6-12 speed)",
       "tags": [
@@ -5518,13 +5521,13 @@
       "availability": "in_stock",
       "stock_quantity": 25,
       "url": "https://www.bikestylish.ro/elastice-ventura-6-buc.html",
-      "image": "https://s2.cdnmpro.com/861667841/p/raw/1/elastice-ventura-6-buc~15846321.webp",
+      "image": "https://s2.cdnmpro.com/861667841/p/raw/4/elastice-ventura-6-buc~15846324.webp",
       "images": [
-        "https://s2.cdnmpro.com/861667841/p/raw/1/elastice-ventura-6-buc~15846321.webp",
         "https://s2.cdnmpro.com/861667841/p/raw/4/elastice-ventura-6-buc~15846324.webp",
+        "https://s2.cdnmpro.com/861667841/p/raw/5/elastice-ventura-6-buc~15982875.webp",
+        "https://s2.cdnmpro.com/861667841/p/raw/1/elastice-ventura-6-buc~15846321.webp",
         "https://s2.cdnmpro.com/861667841/p/raw/7/elastice-ventura-6-buc~15846327.webp",
-        "https://s2.cdnmpro.com/861667841/p/raw/0/elastice-ventura-6-buc~15846330.webp",
-        "https://s2.cdnmpro.com/861667841/p/raw/3/elastice-ventura-6-buc~15846333.webp"
+        "https://s2.cdnmpro.com/861667841/p/raw/0/elastice-ventura-6-buc~15846330.webp"
       ],
       "tags": [
         "Accesorii",
@@ -7111,7 +7114,7 @@
       "name": "Jante Frane V-Brake",
       "full_path": "Roti > Jante > Jante Frane V-Brake",
       "product_count": 23,
-      "in_stock_count": 22
+      "in_stock_count": 21
     },
     {
       "id": "lanturi",
@@ -7174,7 +7177,7 @@
       "name": "Manete Schimbator",
       "full_path": "Componente > Transmisie > Schimbatoare > Manete Schimbator",
       "product_count": 26,
-      "in_stock_count": 20
+      "in_stock_count": 19
     },
     {
       "id": "mansoane",
