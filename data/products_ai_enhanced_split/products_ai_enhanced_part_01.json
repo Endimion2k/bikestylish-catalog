@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T03:07:06.598881+00:00",
+  "last_updated": "2026-12-09T03:09:03.358451+00:00",
   "total_products": 250,
   "source": "sportxteam_feed",
   "part_info": {
@@ -589,8 +589,8 @@
       "price": 55.0,
       "price_net": 45.45,
       "currency": "RON",
-      "availability": "in_stock",
-      "stock_quantity": 7,
+      "availability": "limited",
+      "stock_quantity": 3,
       "weight_kg": 0.75,
       "url": "https://www.bikestylish.ro/anvelopa-kenda-26x1-75-47-559-k-831a.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/4/anvelopa-kenda-26x1-75-47-559-k-831a~8278564.webp",
@@ -1458,7 +1458,7 @@
       "price_net": 30.58,
       "currency": "RON",
       "availability": "in_stock",
-      "stock_quantity": 501,
+      "stock_quantity": 497,
       "weight_kg": 0.19,
       "url": "https://www.bikestylish.ro/camera-kenda-16-x-2-30-2-50-av-valva-45.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/5/camera-kenda-16-x-2-30-2-50-av-valva-45~8278675.webp",
@@ -1673,7 +1673,7 @@
       "price_net": 12.4,
       "currency": "RON",
       "availability": "in_stock",
-      "stock_quantity": 134,
+      "stock_quantity": 114,
       "weight_kg": 0.18,
       "url": "https://www.bikestylish.ro/camera-kuj0-700-x-28-45c-28-47-622-630-635-av-35mm-oem.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/9/camera-kuj0-700-x-28-45c-28-47-622-630-635-av-35mm-oem~8278699.webp",
@@ -2037,7 +2037,7 @@
       "price_net": 45.45,
       "currency": "RON",
       "availability": "in_stock",
-      "stock_quantity": 31,
+      "stock_quantity": 27,
       "weight_kg": 0.6,
       "url": "https://www.bikestylish.ro/anvelopa-kenda-kourier-26-x-1-3-8-37-590-k-192.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/7/anvelopa-kenda-kourier-26-x-1-3-8-37-590-k-192~8278747.webp",
@@ -2067,7 +2067,7 @@
       "price_net": 45.45,
       "currency": "RON",
       "availability": "in_stock",
-      "stock_quantity": 25,
+      "stock_quantity": 21,
       "weight_kg": 0.86,
       "url": "https://www.bikestylish.ro/anvelopa-kenda-khan-26x1-95-50-559-k-935.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/0/anvelopa-kenda-khan-26x1-95-50-559-k-935~8278750.webp",
@@ -3624,7 +3624,7 @@
       "price_net": 29.75,
       "currency": "RON",
       "availability": "in_stock",
-      "stock_quantity": 49,
+      "stock_quantity": 45,
       "weight_kg": 0.3,
       "url": "https://www.bikestylish.ro/husa-sa-cu-gel-velo-standard-s.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/3/husa-sa-cu-gel-velo-standard-s~8278963.webp",
@@ -4126,7 +4126,7 @@
       "price_net": 12.4,
       "currency": "RON",
       "availability": "in_stock",
-      "stock_quantity": 154,
+      "stock_quantity": 150,
       "weight_kg": 0.07,
       "url": "https://www.bikestylish.ro/stop-spate-cu-baterii-m-wave-helios-5-3.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/6/stop-spate-cu-baterii-m-wave-helios-5-3~8279896.webp",
@@ -7523,7 +7523,7 @@
       "name": "Anvelope Rigide",
       "full_path": "Componente > Anvelope - Camere > Anvelope Rigide",
       "product_count": 180,
-      "in_stock_count": 111
+      "in_stock_count": 110
     },
     {
       "id": "anvelope-tubulare",
@@ -7782,7 +7782,7 @@
       "name": "Cosuri  Fata",
       "full_path": "Accesorii > TRANSPORT > Cosuri Transport > Cosuri  Fata",
       "product_count": 22,
-      "in_stock_count": 17
+      "in_stock_count": 16
     },
     {
       "id": "cosuri-spate",
@@ -7971,7 +7971,7 @@
       "name": "Jante Frane V-Brake",
       "full_path": "Roti > Jante > Jante Frane V-Brake",
       "product_count": 23,
-      "in_stock_count": 21
+      "in_stock_count": 20
     },
     {
       "id": "lanturi",
@@ -8279,7 +8279,7 @@
       "name": "Sei",
       "full_path": "Componente > Sei - Tije - Coliere > Sei",
       "product_count": 80,
-      "in_stock_count": 67
+      "in_stock_count": 66
     },
     {
       "id": "sei-tije-coliere",
@@ -8468,7 +8468,7 @@
       "name": "Unelte Lant",
       "full_path": "Service > Unelte Service > Unelte  Biciclete > Unelte Lant",
       "product_count": 20,
-      "in_stock_count": 18
+      "in_stock_count": 17
     },
     {
       "id": "unelte-pedale",

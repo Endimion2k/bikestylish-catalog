@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T03:07:06.598881+00:00",
+  "last_updated": "2026-12-09T03:09:03.358451+00:00",
   "total_products": 250,
   "source": "sportxteam_feed",
   "part_info": {
@@ -135,7 +135,7 @@
       "price_net": 55.37,
       "currency": "RON",
       "availability": "in_stock",
-      "stock_quantity": 10,
+      "stock_quantity": 9,
       "weight_kg": 0.69,
       "url": "https://www.bikestylish.ro/sa-ventura-fc-gel-o-zone.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/2/sa-ventura-fc-gel-o-zone~8287792.webp",
@@ -162,8 +162,8 @@
       "price": 88.0,
       "price_net": 72.73,
       "currency": "RON",
-      "availability": "limited",
-      "stock_quantity": 1,
+      "availability": "out_of_stock",
+      "stock_quantity": 0,
       "weight_kg": 0.55,
       "url": "https://www.bikestylish.ro/sa-m-wave-vacu-comp-l.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/5/sa-m-wave-vacu-comp-l~8287795.webp",
@@ -2321,7 +2321,7 @@
       "price_net": 9.09,
       "currency": "RON",
       "availability": "in_stock",
-      "stock_quantity": 112,
+      "stock_quantity": 109,
       "weight_kg": 0.06,
       "url": "https://www.bikestylish.ro/set-leviere-anvelope-3-buc-m-wave-tp-l1-plastic.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/4/set-leviere-anvelope-3-buc-m-wave-tp-l1-plastic~8289034.webp",
@@ -2735,7 +2735,7 @@
       "price_net": 9.92,
       "currency": "RON",
       "availability": "in_stock",
-      "stock_quantity": 50,
+      "stock_quantity": 45,
       "weight_kg": 0.02,
       "url": "https://www.bikestylish.ro/sonerie-aluminiu-sxt-alu-tl-s-negru-anodizat.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/2/sonerie-aluminiu-sxt-alu-tl-s-negru-anodizat~8289082.webp",
@@ -7573,7 +7573,7 @@
       "name": "Anvelope Rigide",
       "full_path": "Componente > Anvelope - Camere > Anvelope Rigide",
       "product_count": 180,
-      "in_stock_count": 111
+      "in_stock_count": 110
     },
     {
       "id": "anvelope-tubulare",
@@ -7832,7 +7832,7 @@
       "name": "Cosuri  Fata",
       "full_path": "Accesorii > TRANSPORT > Cosuri Transport > Cosuri  Fata",
       "product_count": 22,
-      "in_stock_count": 17
+      "in_stock_count": 16
     },
     {
       "id": "cosuri-spate",
@@ -8021,7 +8021,7 @@
       "name": "Jante Frane V-Brake",
       "full_path": "Roti > Jante > Jante Frane V-Brake",
       "product_count": 23,
-      "in_stock_count": 21
+      "in_stock_count": 20
     },
     {
       "id": "lanturi",
@@ -8329,7 +8329,7 @@
       "name": "Sei",
       "full_path": "Componente > Sei - Tije - Coliere > Sei",
       "product_count": 80,
-      "in_stock_count": 67
+      "in_stock_count": 66
     },
     {
       "id": "sei-tije-coliere",
@@ -8518,7 +8518,7 @@
       "name": "Unelte Lant",
       "full_path": "Service > Unelte Service > Unelte  Biciclete > Unelte Lant",
       "product_count": 20,
-      "in_stock_count": 18
+      "in_stock_count": 17
     },
     {
       "id": "unelte-pedale",
