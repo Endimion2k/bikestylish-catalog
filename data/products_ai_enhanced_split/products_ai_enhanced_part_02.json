@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T03:09:03.358451+00:00",
+  "last_updated": "2026-12-10T03:09:04.752952+00:00",
   "total_products": 250,
   "source": "sportxteam_feed",
   "part_info": {
@@ -2056,8 +2056,8 @@
       "price": 324.5,
       "price_net": 268.18,
       "currency": "RON",
-      "availability": "limited",
-      "stock_quantity": 1,
+      "availability": "out_of_stock",
+      "stock_quantity": 0,
       "url": "https://www.bikestylish.ro/butuc-fata-novatec-d791sb-a-24h-fd.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/9/butuc-fata-novatec-d791sb-a-24h-fd~8280559.webp",
       "images": [
@@ -2980,7 +2980,7 @@
       "price_net": 164.46,
       "currency": "RON",
       "availability": "limited",
-      "stock_quantity": 3,
+      "stock_quantity": 2,
       "weight_kg": 0.43,
       "url": "https://www.bikestylish.ro/pedale-ht-pa12a-sky-blue-292c-pini-detasabili.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/5/pedale-ht-pa12a-sky-blue-292c-pini-detasabili~8280655.webp",
@@ -3897,7 +3897,7 @@
       "price_net": 57.02,
       "currency": "RON",
       "availability": "in_stock",
-      "stock_quantity": 79,
+      "stock_quantity": 80,
       "weight_kg": 0.15,
       "url": "https://www.bikestylish.ro/set-conversie-single-speed-sxt-14t-16t-18t.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/5/set-conversie-single-speed-sxt-14t-16t-18t~15694875.webp",
@@ -5632,7 +5632,7 @@
       "price_net": 15.7,
       "currency": "RON",
       "availability": "in_stock",
-      "stock_quantity": 25,
+      "stock_quantity": 13,
       "url": "https://www.bikestylish.ro/subansamblu-ax-metal-bmx-neco-silver.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/2/subansamblu-ax-metal-bmx-neco-silver~8281972.webp",
       "images": [
@@ -7636,7 +7636,7 @@
       "name": "Butuci Frana Disc",
       "full_path": "Roti > Butuci - Accesorii > Butuci Frana Disc",
       "product_count": 124,
-      "in_stock_count": 75
+      "in_stock_count": 74
     },
     {
       "id": "butuci-pedalieri",
