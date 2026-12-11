@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T03:09:04.752952+00:00",
+  "last_updated": "2026-12-11T03:09:45.876076+00:00",
   "total_products": 250,
   "source": "sportxteam_feed",
   "part_info": {
@@ -1653,7 +1653,7 @@
       "price_net": 24.79,
       "currency": "RON",
       "availability": "in_stock",
-      "stock_quantity": 45,
+      "stock_quantity": 43,
       "weight_kg": 0.44,
       "url": "https://www.bikestylish.ro/anvelopa-kujo-tony-t-16x1-75-47-305.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/7/anvelopa-kujo-tony-t-16x1-75-47-305~8286727.webp",
@@ -1683,8 +1683,8 @@
       "price": 40.0,
       "price_net": 33.06,
       "currency": "RON",
-      "availability": "limited",
-      "stock_quantity": 4,
+      "availability": "out_of_stock",
+      "stock_quantity": 0,
       "weight_kg": 0.79,
       "url": "https://www.bikestylish.ro/anvelopa-kujo-mrs-marble-20-x-2-125-53-406.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/0/anvelopa-kujo-mrs-marble-20-x-2-125-53-406~8286730.webp",
@@ -4381,7 +4381,7 @@
       "price_net": 27.27,
       "currency": "RON",
       "availability": "in_stock",
-      "stock_quantity": 27,
+      "stock_quantity": 26,
       "weight_kg": 0.1,
       "url": "https://www.bikestylish.ro/mansoane-sxt-cloud-slick-fix-6-130-mm.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/9/mansoane-sxt-cloud-slick-fix-6-130-mm~15728079.webp",
@@ -4897,7 +4897,7 @@
       "price_net": 204.55,
       "currency": "RON",
       "availability": "limited",
-      "stock_quantity": 2,
+      "stock_quantity": 1,
       "weight_kg": 2.0,
       "url": "https://www.bikestylish.ro/furca-cu-suspensie-ventura-blast-26-1-1-8-travel-40-mm-disc-v-brake.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/6/furca-cu-suspensie-ventura-blast-26-1-1-8-travel-40-mm-disc-v-brake~8287516.webp",
@@ -5839,7 +5839,7 @@
       "price_net": 24.79,
       "currency": "RON",
       "availability": "in_stock",
-      "stock_quantity": 53,
+      "stock_quantity": 33,
       "weight_kg": 0.04,
       "url": "https://www.bikestylish.ro/placute-frana-m-wave-shimano-tektro-promax-organice.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/2/placute-frana-m-wave-shimano-tektro-promax-organice~8287612.webp",
@@ -7544,7 +7544,7 @@
       "name": "Anvelope Rigide",
       "full_path": "Componente > Anvelope - Camere > Anvelope Rigide",
       "product_count": 180,
-      "in_stock_count": 110
+      "in_stock_count": 109
     },
     {
       "id": "anvelope-tubulare",
@@ -8020,14 +8020,14 @@
       "name": "Lumini Fata",
       "full_path": "Accesorii > Lumini > Lumini Fata",
       "product_count": 31,
-      "in_stock_count": 25
+      "in_stock_count": 24
     },
     {
       "id": "lumini-spate",
       "name": "Lumini Spate",
       "full_path": "Accesorii > Lumini > Lumini Spate",
       "product_count": 31,
-      "in_stock_count": 25
+      "in_stock_count": 24
     },
     {
       "id": "mtb-full-face",
@@ -8496,7 +8496,7 @@
       "name": "Unelte Pedale",
       "full_path": "Service > Unelte Service > Unelte  Biciclete > Unelte Pedale",
       "product_count": 5,
-      "in_stock_count": 5
+      "in_stock_count": 4
     },
     {
       "id": "unelte-pinioane",
