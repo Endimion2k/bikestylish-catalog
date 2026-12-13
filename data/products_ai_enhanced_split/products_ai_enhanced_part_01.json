@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-12T03:08:09.715778+00:00",
+  "last_updated": "2026-12-13T03:09:23.012288+00:00",
   "total_products": 250,
   "source": "sportxteam_feed",
   "part_info": {
     "part_number": 1,
     "total_parts": 19,
     "product_range": "1-250",
-    "original_total": 4724
+    "original_total": 4732
   },
   "products": [
     {
@@ -52,7 +52,7 @@
       "price_net": 45.45,
       "currency": "RON",
       "availability": "in_stock",
-      "stock_quantity": 29,
+      "stock_quantity": 28,
       "weight_kg": 0.65,
       "url": "https://www.bikestylish.ro/anvelopa-kenda-krackpot-20x1-95-50-406-k-907-alb.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/0/anvelopa-kenda-krackpot-20x1-95-50-406-k-907-alb~8278510.webp",
@@ -150,8 +150,8 @@
       "price": 55.0,
       "price_net": 45.45,
       "currency": "RON",
-      "availability": "in_stock",
-      "stock_quantity": 6,
+      "availability": "limited",
+      "stock_quantity": 5,
       "weight_kg": 0.63,
       "url": "https://www.bikestylish.ro/anvelopa-kenda-krackpot-20x1-95-50-406-k-907-galben.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/9/anvelopa-kenda-krackpot-20x1-95-50-406-k-907-galben~8278519.webp",
@@ -8432,7 +8432,7 @@
       "id": "truse-mini-truse",
       "name": "Truse - Mini Truse",
       "full_path": "Service > Unelte Service > Truse - Mini Truse",
-      "product_count": 16,
+      "product_count": 24,
       "in_stock_count": 14
     },
     {
