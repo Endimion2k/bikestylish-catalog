@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15T03:09:22.991373+00:00",
+  "last_updated": "2026-12-16T03:06:41.541239+00:00",
   "total_products": 250,
   "source": "sportxteam_feed",
   "part_info": {
@@ -868,8 +868,8 @@
       "price": 73.0,
       "price_net": 60.33,
       "currency": "RON",
-      "availability": "limited",
-      "stock_quantity": 2,
+      "availability": "in_stock",
+      "stock_quantity": 15,
       "weight_kg": 0.9,
       "url": "https://www.bikestylish.ro/angrenaj-metal-sxt-1v-negru-38t.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/0/angrenaj-metal-sxt-1v-negru-38t~15971910.webp",
@@ -953,7 +953,7 @@
       "price_net": 1.65,
       "currency": "RON",
       "availability": "in_stock",
-      "stock_quantity": 418,
+      "stock_quantity": 416,
       "weight_kg": 0.02,
       "url": "https://www.bikestylish.ro/sabot-frana-sxt-40-mm-1buc.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/0/sabot-frana-sxt-40-mm-1buc~8292610.webp",
@@ -7441,7 +7441,7 @@
       "name": "Banda Janta",
       "full_path": "Componente > Anvelope - Camere > Banda Janta",
       "product_count": 30,
-      "in_stock_count": 26
+      "in_stock_count": 25
     },
     {
       "id": "bandane-caciuli-sepci",
@@ -7721,7 +7721,7 @@
       "name": "Foi Angrenaje",
       "full_path": "Componente > Transmisie > Pedaliere > Foi Angrenaje",
       "product_count": 36,
-      "in_stock_count": 27
+      "in_stock_count": 26
     },
     {
       "id": "frane-disc",
@@ -8351,7 +8351,7 @@
       "name": "Urechi Cadru",
       "full_path": "Componente > Urechi - Cadre > Urechi Cadru",
       "product_count": 1114,
-      "in_stock_count": 397
+      "in_stock_count": 395
     }
   ],
   "brands": [
