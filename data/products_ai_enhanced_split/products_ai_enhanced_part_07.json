@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T03:06:59.973615+00:00",
+  "last_updated": "2026-12-18T03:06:49.909363+00:00",
   "total_products": 250,
   "source": "sportxteam_feed",
   "part_info": {
@@ -1798,8 +1798,8 @@
       "price": 49.0,
       "price_net": 40.5,
       "currency": "RON",
-      "availability": "limited",
-      "stock_quantity": 1,
+      "availability": "out_of_stock",
+      "stock_quantity": 0,
       "url": "https://www.bikestylish.ro/vaselina-shimano-shadow-rd-50-g.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/4/vaselina-shimano-shadow-rd-50-g~8290744.webp",
       "images": [
@@ -3241,7 +3241,7 @@
       "price_net": 81.82,
       "currency": "RON",
       "availability": "in_stock",
-      "stock_quantity": 11,
+      "stock_quantity": 10,
       "weight_kg": 0.08,
       "url": "https://www.bikestylish.ro/pistol-vaselina-m-wave-grease-gun.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/9/pistol-vaselina-m-wave-grease-gun~8290909.webp",
@@ -7144,7 +7144,7 @@
       "name": "Accesorii E-Bike",
       "full_path": "E-Mobility > Accesorii E-Bike",
       "product_count": 7,
-      "in_stock_count": 7
+      "in_stock_count": 6
     },
     {
       "id": "accesorii-lumini",
@@ -8026,7 +8026,7 @@
       "name": "Service",
       "full_path": "Service",
       "product_count": 4,
-      "in_stock_count": 4
+      "in_stock_count": 3
     },
     {
       "id": "set-lumini",
@@ -8124,7 +8124,7 @@
       "name": "Tije Sa",
       "full_path": "Componente > Sei - Tije - Coliere > Tije Sa",
       "product_count": 48,
-      "in_stock_count": 32
+      "in_stock_count": 31
     },
     {
       "id": "transport-biciclete",
@@ -8201,7 +8201,7 @@
       "name": "Unelte Lant",
       "full_path": "Service > Unelte Service > Unelte  Biciclete > Unelte Lant",
       "product_count": 20,
-      "in_stock_count": 17
+      "in_stock_count": 16
     },
     {
       "id": "unelte-pedale",

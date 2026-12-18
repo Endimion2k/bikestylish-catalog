@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T03:06:59.973615+00:00",
+  "last_updated": "2026-12-18T03:06:49.909363+00:00",
   "total_products": 250,
   "source": "sportxteam_feed",
   "part_info": {
@@ -3241,8 +3241,8 @@
       "price": 93.5,
       "price_net": 77.27,
       "currency": "RON",
-      "availability": "limited",
-      "stock_quantity": 1,
+      "availability": "out_of_stock",
+      "stock_quantity": 0,
       "weight_kg": 0.25,
       "url": "https://www.bikestylish.ro/protectie-acumulator-e-bike-m-wave-e-protect-wrap.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/9/protectie-acumulator-e-bike-m-wave-e-protect-wrap~8286889.webp",
@@ -4058,7 +4058,7 @@
       "price_net": 55.37,
       "currency": "RON",
       "availability": "in_stock",
-      "stock_quantity": 11,
+      "stock_quantity": 10,
       "weight_kg": 1.1,
       "url": "https://www.bikestylish.ro/portbagaj-metal-ventura-screw-on-ii-s-26-28-negru.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/1/portbagaj-metal-ventura-screw-on-ii-s-26-28-negru~8287411.webp",
@@ -4381,7 +4381,7 @@
       "price_net": 27.27,
       "currency": "RON",
       "availability": "in_stock",
-      "stock_quantity": 26,
+      "stock_quantity": 24,
       "weight_kg": 0.1,
       "url": "https://www.bikestylish.ro/mansoane-sxt-cloud-slick-fix-6-130-mm.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/9/mansoane-sxt-cloud-slick-fix-6-130-mm~15728079.webp",
@@ -5042,7 +5042,7 @@
       "price_net": 3.31,
       "currency": "RON",
       "availability": "in_stock",
-      "stock_quantity": 243,
+      "stock_quantity": 213,
       "weight_kg": 0.02,
       "url": "https://www.bikestylish.ro/cablu-schimbator-sxt-4-4-1-2-x-2100-mm-zinc.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/4/cablu-schimbator-sxt-4%E2%80%944-1-2-x-2100-mm-zinc~8287534.webp",
@@ -5435,7 +5435,7 @@
       "price_net": 440.0,
       "currency": "RON",
       "availability": "in_stock",
-      "stock_quantity": 55,
+      "stock_quantity": 54,
       "weight_kg": 1.86,
       "url": "https://www.bikestylish.ro/cutie-cablu-schimbator-inox-promax-100-buc-mtb.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/6/cutie-cablu-schimbator-inox-promax-100-buc-mtb~8287576.webp",
@@ -5471,7 +5471,7 @@
       "price_net": 440.0,
       "currency": "RON",
       "availability": "in_stock",
-      "stock_quantity": 19,
+      "stock_quantity": 18,
       "weight_kg": 2.76,
       "url": "https://www.bikestylish.ro/cutie-cablu-frana-inox-promax-2000bg-100-buc-mtb.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/9/cutie-cablu-frana-inox-promax-2000bg-100-buc-mtb~8287579.webp",
@@ -5507,7 +5507,7 @@
       "price_net": 136.36,
       "currency": "RON",
       "availability": "in_stock",
-      "stock_quantity": 37,
+      "stock_quantity": 35,
       "weight_kg": 1.97,
       "url": "https://www.bikestylish.ro/camasa-frana-promax-5-mm-30-m-cutie-teflonata-negru.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/2/camasa-frana-promax-5-mm-30-m-cutie-teflonata-negru~8287582.webp",
@@ -7432,7 +7432,7 @@
       "name": "Accesorii E-Bike",
       "full_path": "E-Mobility > Accesorii E-Bike",
       "product_count": 7,
-      "in_stock_count": 7
+      "in_stock_count": 6
     },
     {
       "id": "accesorii-lumini",
@@ -8314,7 +8314,7 @@
       "name": "Service",
       "full_path": "Service",
       "product_count": 4,
-      "in_stock_count": 4
+      "in_stock_count": 3
     },
     {
       "id": "set-lumini",
@@ -8412,7 +8412,7 @@
       "name": "Tije Sa",
       "full_path": "Componente > Sei - Tije - Coliere > Tije Sa",
       "product_count": 48,
-      "in_stock_count": 32
+      "in_stock_count": 31
     },
     {
       "id": "transport-biciclete",
@@ -8489,7 +8489,7 @@
       "name": "Unelte Lant",
       "full_path": "Service > Unelte Service > Unelte  Biciclete > Unelte Lant",
       "product_count": 20,
-      "in_stock_count": 17
+      "in_stock_count": 16
     },
     {
       "id": "unelte-pedale",
