@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T03:07:58.649036+00:00",
+  "last_updated": "2026-12-22T03:06:54.638141+00:00",
   "total_products": 250,
   "source": "sportxteam_feed",
   "part_info": {
@@ -812,8 +812,8 @@
       "price": 75.9,
       "price_net": 62.73,
       "currency": "RON",
-      "availability": "limited",
-      "stock_quantity": 1,
+      "availability": "out_of_stock",
+      "stock_quantity": 0,
       "weight_kg": 0.1,
       "url": "https://www.bikestylish.ro/set-placute-spd-exustar-e-arc11.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/2/set-placute-spd-exustar-e-arc11~8292592.webp",
@@ -1039,7 +1039,7 @@
       "price_net": 18.18,
       "currency": "RON",
       "availability": "in_stock",
-      "stock_quantity": 25,
+      "stock_quantity": 20,
       "weight_kg": 0.09,
       "url": "https://www.bikestylish.ro/mansoane-sxt-twist-shift-l-90-mm-negru.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/7/mansoane-sxt-twist-shift-l-90-mm-negru~15962007.webp",
@@ -2464,7 +2464,7 @@
       "price_net": 209.09,
       "currency": "RON",
       "availability": "in_stock",
-      "stock_quantity": 21,
+      "stock_quantity": 19,
       "weight_kg": 1.43,
       "url": "https://www.bikestylish.ro/anvelopa-kenda-gigas-26-x-4-0-98-559-k-1167.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/3/anvelopa-kenda-gigas-26-x-4-0-98-559-k-1167~8324083.webp",
@@ -3153,7 +3153,7 @@
       "price_net": 30.58,
       "currency": "RON",
       "availability": "in_stock",
-      "stock_quantity": 943,
+      "stock_quantity": 939,
       "weight_kg": 0.19,
       "url": "https://www.bikestylish.ro/camera-kenda-14-x-2-50-av-valva-45.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/2/camera-kenda-14-x-2-50-av-valva-45~8324272.webp",
@@ -3765,7 +3765,7 @@
       "price_net": 45.45,
       "currency": "RON",
       "availability": "limited",
-      "stock_quantity": 3,
+      "stock_quantity": 2,
       "weight_kg": 0.33,
       "url": "https://www.bikestylish.ro/sa-sxt-rivet-276-x152-mm-alb.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/2/sa-sxt-rivet-276-x152-mm-alb~8324752.webp",
@@ -3882,8 +3882,8 @@
       "price": 17.6,
       "price_net": 14.55,
       "currency": "RON",
-      "availability": "limited",
-      "stock_quantity": 1,
+      "availability": "out_of_stock",
+      "stock_quantity": 0,
       "weight_kg": 0.05,
       "url": "https://www.bikestylish.ro/colier-tija-sa-m-wave-clampy-qr-34-9-mm-negru.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/8/colier-tija-sa-m-wave-clampy-qr-34-9-mm-negru~8324788.webp",
@@ -7273,14 +7273,14 @@
       "name": "Accesorii Pedale",
       "full_path": "Componente > Pedale > Accesorii Pedale",
       "product_count": 15,
-      "in_stock_count": 13
+      "in_stock_count": 11
     },
     {
       "id": "accesorii-pompe-co2",
       "name": "Accesorii Pompe -CO2",
       "full_path": "Accesorii > Pompe Ciclism > Accesorii Pompe -CO2",
       "product_count": 6,
-      "in_stock_count": 6
+      "in_stock_count": 5
     },
     {
       "id": "adaptoare-frana",
@@ -7406,7 +7406,7 @@
       "name": "B.B-Pedalier",
       "full_path": "Service > Unelte Service > Unelte  Biciclete > B.B-Pedalier",
       "product_count": 28,
-      "in_stock_count": 27
+      "in_stock_count": 26
     },
     {
       "id": "bmx",
@@ -7609,7 +7609,7 @@
       "name": "Coliere Tija Sa",
       "full_path": "Componente > Sei - Tije - Coliere > Coliere Tija Sa",
       "product_count": 21,
-      "in_stock_count": 16
+      "in_stock_count": 15
     },
     {
       "id": "componente-e-bike",
@@ -7903,7 +7903,7 @@
       "name": "Mini Pompe",
       "full_path": "Accesorii > Pompe Ciclism > Mini Pompe",
       "product_count": 21,
-      "in_stock_count": 18
+      "in_stock_count": 17
     },
     {
       "id": "motoare-e-bike",
@@ -7931,7 +7931,7 @@
       "name": "Oglinzi",
       "full_path": "Accesorii > Sonerii - Oglinzi > Oglinzi",
       "product_count": 24,
-      "in_stock_count": 21
+      "in_stock_count": 20
     },
     {
       "id": "pantaloni-ciclism",
@@ -8085,7 +8085,7 @@
       "name": "Roti-Spite",
       "full_path": "Service > Unelte Service > Unelte  Biciclete > Roti-Spite",
       "product_count": 26,
-      "in_stock_count": 25
+      "in_stock_count": 24
     },
     {
       "id": "roti-custom-hand-built",
@@ -8176,7 +8176,7 @@
       "name": "Sonerii",
       "full_path": "Accesorii > Sonerii - Oglinzi > Sonerii",
       "product_count": 51,
-      "in_stock_count": 46
+      "in_stock_count": 44
     },
     {
       "id": "spite-aero-inox",
@@ -8316,7 +8316,7 @@
       "name": "Unelte Lant",
       "full_path": "Service > Unelte Service > Unelte  Biciclete > Unelte Lant",
       "product_count": 20,
-      "in_stock_count": 16
+      "in_stock_count": 15
     },
     {
       "id": "unelte-pedale",

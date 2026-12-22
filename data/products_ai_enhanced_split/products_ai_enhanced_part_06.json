@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T03:07:58.649036+00:00",
+  "last_updated": "2026-12-22T03:06:54.638141+00:00",
   "total_products": 250,
   "source": "sportxteam_feed",
   "part_info": {
@@ -414,7 +414,7 @@
       "price_net": 223.14,
       "currency": "RON",
       "availability": "in_stock",
-      "stock_quantity": 9,
+      "stock_quantity": 8,
       "weight_kg": 1.5,
       "url": "https://www.bikestylish.ro/roata-spate-sxt-28-29-622-x-19c-36h-butuc-casetat-qr-8-11-v.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/4/roata-spate-sxt-28-29-622-x-19c-36h-butuc-casetat-qr-8-11-v~15616644.webp",
@@ -1346,8 +1346,8 @@
       "price": 64.9,
       "price_net": 53.64,
       "currency": "RON",
-      "availability": "limited",
-      "stock_quantity": 4,
+      "availability": "out_of_stock",
+      "stock_quantity": 0,
       "weight_kg": 0.1,
       "url": "https://www.bikestylish.ro/pompa-co2-cartus-co2-luft.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/7/pompa-co2-cartus-co2-luft~8287927.webp",
@@ -1435,8 +1435,8 @@
       "price": 65.0,
       "price_net": 53.72,
       "currency": "RON",
-      "availability": "in_stock",
-      "stock_quantity": 6,
+      "availability": "limited",
+      "stock_quantity": 5,
       "weight_kg": 0.05,
       "url": "https://www.bikestylish.ro/cutter-conducte-hidraulice-super-b-tb-hc20.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/6/cutter-conducte-hidraulice-super-b-tb-hc20~8287936.webp",
@@ -1933,7 +1933,7 @@
       "price_net": 50.0,
       "currency": "RON",
       "availability": "in_stock",
-      "stock_quantity": 33,
+      "stock_quantity": 29,
       "weight_kg": 0.13,
       "url": "https://www.bikestylish.ro/oglinda-bicicleta-m-wave-spy-base-3d.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/2/oglinda-bicicleta-m-wave-spy-base-3d~8288992.webp",
@@ -2196,7 +2196,7 @@
       "price_net": 41.32,
       "currency": "RON",
       "availability": "in_stock",
-      "stock_quantity": 42,
+      "stock_quantity": 38,
       "weight_kg": 0.07,
       "url": "https://www.bikestylish.ro/sonerie-m-wave-bella-c-yell-negru.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/2/sonerie-m-wave-bella-c-yell-negru~8289022.webp",
@@ -2355,7 +2355,7 @@
       "price_net": 27.27,
       "currency": "RON",
       "availability": "in_stock",
-      "stock_quantity": 49,
+      "stock_quantity": 45,
       "weight_kg": 0.08,
       "url": "https://www.bikestylish.ro/set-leviere-anvelope-2-buc-m-wave-pro.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/7/set-leviere-anvelope-2-buc-m-wave-pro~8289037.webp",
@@ -2735,7 +2735,7 @@
       "price_net": 9.92,
       "currency": "RON",
       "availability": "in_stock",
-      "stock_quantity": 45,
+      "stock_quantity": 39,
       "weight_kg": 0.02,
       "url": "https://www.bikestylish.ro/sonerie-aluminiu-sxt-alu-tl-s-negru-anodizat.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/2/sonerie-aluminiu-sxt-alu-tl-s-negru-anodizat~8289082.webp",
@@ -2768,7 +2768,7 @@
       "price_net": 1152.89,
       "currency": "RON",
       "availability": "limited",
-      "stock_quantity": 3,
+      "stock_quantity": 2,
       "url": "https://www.bikestylish.ro/furca-cu-suspensie-27-5-650b-plus-sr-suntour-aion35-boost-rlr-120-mm.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/6/furca-cu-suspensie-27-5-650b-plus-sr-suntour-aion35-boost-rlr-120-mm~15722796.webp",
       "images": [
@@ -3010,7 +3010,7 @@
       "price_net": 49.59,
       "currency": "RON",
       "availability": "in_stock",
-      "stock_quantity": 16,
+      "stock_quantity": 10,
       "weight_kg": 0.13,
       "url": "https://www.bikestylish.ro/oglinda-bicicleta-flexibila-m-wave-spy-flex-diamt-70-mm.html",
       "image": "https://s2.cdnmpro.com/861667841/p/raw/5/oglinda-bicicleta-flexibila-m-wave-spy-flex-diamt-70-mm~8289115.webp",
@@ -7475,14 +7475,14 @@
       "name": "Accesorii Pedale",
       "full_path": "Componente > Pedale > Accesorii Pedale",
       "product_count": 15,
-      "in_stock_count": 13
+      "in_stock_count": 11
     },
     {
       "id": "accesorii-pompe-co2",
       "name": "Accesorii Pompe -CO2",
       "full_path": "Accesorii > Pompe Ciclism > Accesorii Pompe -CO2",
       "product_count": 6,
-      "in_stock_count": 6
+      "in_stock_count": 5
     },
     {
       "id": "adaptoare-frana",
@@ -7608,7 +7608,7 @@
       "name": "B.B-Pedalier",
       "full_path": "Service > Unelte Service > Unelte  Biciclete > B.B-Pedalier",
       "product_count": 28,
-      "in_stock_count": 27
+      "in_stock_count": 26
     },
     {
       "id": "bmx",
@@ -7811,7 +7811,7 @@
       "name": "Coliere Tija Sa",
       "full_path": "Componente > Sei - Tije - Coliere > Coliere Tija Sa",
       "product_count": 21,
-      "in_stock_count": 16
+      "in_stock_count": 15
     },
     {
       "id": "componente-e-bike",
@@ -8105,7 +8105,7 @@
       "name": "Mini Pompe",
       "full_path": "Accesorii > Pompe Ciclism > Mini Pompe",
       "product_count": 21,
-      "in_stock_count": 18
+      "in_stock_count": 17
     },
     {
       "id": "motoare-e-bike",
@@ -8133,7 +8133,7 @@
       "name": "Oglinzi",
       "full_path": "Accesorii > Sonerii - Oglinzi > Oglinzi",
       "product_count": 24,
-      "in_stock_count": 21
+      "in_stock_count": 20
     },
     {
       "id": "pantaloni-ciclism",
@@ -8287,7 +8287,7 @@
       "name": "Roti-Spite",
       "full_path": "Service > Unelte Service > Unelte  Biciclete > Roti-Spite",
       "product_count": 26,
-      "in_stock_count": 25
+      "in_stock_count": 24
     },
     {
       "id": "roti-custom-hand-built",
@@ -8378,7 +8378,7 @@
       "name": "Sonerii",
       "full_path": "Accesorii > Sonerii - Oglinzi > Sonerii",
       "product_count": 51,
-      "in_stock_count": 46
+      "in_stock_count": 44
     },
     {
       "id": "spite-aero-inox",
@@ -8518,7 +8518,7 @@
       "name": "Unelte Lant",
       "full_path": "Service > Unelte Service > Unelte  Biciclete > Unelte Lant",
       "product_count": 20,
-      "in_stock_count": 16
+      "in_stock_count": 15
     },
     {
       "id": "unelte-pedale",
